@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>e-HKSP | e-Healthy Kids School Project</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #2d6a4f 0%, #1b4332 100%); }
+    </style>
+</head>
+<body class="bg-slate-50 text-gray-800">
+
+    <header class="fixed w-full z-50 bg-white/90 backdrop-blur-md shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="bg-green-600 text-white p-2 rounded-lg">
+                    <i class="fas fa-heartbeat"></i>
+                </div>
+                <span class="text-xl font-bold text-green-800">e-HKSP</span>
+            </div>
+            <nav class="hidden md:flex space-x-8 font-medium text-gray-600">
+                <a href="#about" class="hover:text-green-600 transition">About</a>
+                <a href="#services" class="hover:text-green-600 transition">Services</a>
+                <a href="#goals" class="hover:text-green-600 transition">Goals</a>
+                <a href="#contact" class="hover:text-green-600 transition">Contact</a>
+            </nav>
+            <button class="bg-green-600 text-white px-6 py-2 rounded-full font-semibold hover:bg-green-700 transition">
+                Join Platform
+            </button>
+        </div>
+    </header>
+
+    <section class="pt-32 pb-20 gradient-bg text-white">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h1 class="text-4xl md:text-5xl font-bold leading-tight mb-6">
+                    Integrating Nutrition and Preventive Health in Schools
+                </h1>
+                <p class="text-lg text-green-100 mb-8 opacity-90">
+                    A comprehensive digital ecosystem designed for kindergarten and primary school students to promote healthy eating habits and structured health monitoring.
+                </p>
+                <div class="flex space-x-4">
+                    <a href="#services" class="bg-white text-green-800 px-8 py-3 rounded-lg font-bold hover:bg-green-50 transition">Explore Services</a>
+                    <a href="#about" class="border border-white/30 px-8 py-3 rounded-lg font-bold hover:bg-white/10 transition">Learn More</a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <div class="relative w-full max-w-md h-64 bg-white/10 rounded-3xl border border-white/20 flex items-center justify-center backdrop-blur-sm">
+                   <i class="fas fa-mobile-alt text-9xl opacity-20 absolute"></i>
+                   <div class="z-10 text-center">
+                       <i class="fas fa-apple-alt text-5xl text-orange-400 mb-4"></i>
+                       <p class="font-semibold text-xl">Digital Health Profile</p>
+                       <p class="text-sm text-green-200">Real-time Student Monitoring</p>
+                   </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <span class="text-green-600 font-bold tracking-widest uppercase text-sm">Our Initiative</span>
+                    <h2 class="text-3xl font-bold mt-2 mb-6 text-gray-900">Project Overview</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        The e-Healthy Kids School Project (e-HKSP) is an electronic-based school nutrition and preventive healthcare system. We combine physical service delivery, such as healthy meal preparation and screenings, with a powerful digital platform for tracking and communication.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="p-4 bg-green-50 rounded-xl">
+                            <h4 class="font-bold text-green-800 mb-1">Vision</h4>
+                            <p class="text-xs text-gray-600">To be a leading digital health model supporting sustainable educational development.</p>
+                        </div>
+                        <div class="p-4 bg-blue-50 rounded-xl">
+                            <h4 class="font-bold text-blue-800 mb-1">Mission</h4>
+                            <p class="text-xs text-gray-600">Improving learning outcomes through technology-driven nutrition and professional monitoring.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-100 p-8 rounded-2xl">
+                    <h3 class="font-bold text-xl mb-4">Why e-HKSP?</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start space-x-3">
+                            <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                            <span class="text-sm text-gray-700">Combines e-commerce, logistics, and healthcare services.</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                            <span class="text-sm text-gray-700">Directly addresses childhood obesity and unhealthy eating habits.</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                            <span class="text-sm text-gray-700">Aligns with National Digital Transformation goals.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-20 bg-slate-50">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-4">Integrated Service Products</h2>
+            <p class="text-gray-600 mb-12 max-w-2xl mx-auto">Providing a complete ecosystem for student health and well-being through five core pillars.</p>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="text-green-600 text-3xl mb-4"><i class="fas fa-utensils"></i></div>
+                    <h3 class="font-bold text-xl mb-3">Smart Healthy Meal Program</h3>
+                    <p class="text-sm text-gray-600 mb-4">Daily balanced meals customized for age and dietary needs.</p>
+                    <div class="text-xs font-semibold bg-green-100 text-green-700 inline-block px-3 py-1 rounded-full">Value: Healthy Daily Intake</div>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="text-blue-600 text-3xl mb-4"><i class="fas fa-user-circle"></i></div>
+                    <h3 class="font-bold text-xl mb-3">Digital Student Health Profile</h3>
+                    <p class="text-sm text-gray-600 mb-4">Electronic health records tracking BMI, allergies, and growth markers.</p>
+                    <div class="text-xs font-semibold bg-blue-100 text-blue-700 inline-block px-3 py-1 rounded-full">Value: Long-term Monitoring</div>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="text-orange-600 text-3xl mb-4"><i class="fas fa-stethoscope"></i></div>
+                    <h3 class="font-bold text-xl mb-3">School Health Screening</h3>
+                    <p class="text-sm text-gray-600 mb-4">On-site assessments including weight, height, and preventive screenings.</p>
+                    <div class="text-xs font-semibold bg-orange-100 text-orange-700 inline-block px-3 py-1 rounded-full">Value: Risk Identification</div>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="text-purple-600 text-3xl mb-4"><i class="fas fa-video"></i></div>
+                    <h3 class="font-bold text-xl mb-3">Online Nutrition Consultation</h3>
+                    <p class="text-sm text-gray-600 mb-4">Virtual sessions with certified nutritionists for parents via the platform.</p>
+                    <div class="text-xs font-semibold bg-purple-100 text-purple-700 inline-block px-3 py-1 rounded-full">Value: Professional Advice</div>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition md:col-span-2">
+                    <div class="flex flex-col md:flex-row items-center">
+                        <div class="text-red-600 text-3xl mb-4 md:mb-0 md:mr-6"><i class="fas fa-graduation-cap"></i></div>
+                        <div class="text-left">
+                            <h3 class="font-bold text-xl mb-2">Health Awareness & Training Programs</h3>
+                            <p class="text-sm text-gray-600 mb-3">Interactive workshops designed to teach lifelong healthy eating behaviors.</p>
+                            <div class="text-xs font-semibold bg-red-100 text-red-700 inline-block px-3 py-1 rounded-full">Benefit: Lifelong Healthy Habits</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="goals" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Strategic Goals</h2>
+                <div class="w-20 h-1 bg-green-500 mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="border-l-4 border-green-500 pl-6 py-4">
+                    <span class="text-3xl font-bold text-gray-200 block mb-2">01</span>
+                    <p class="text-gray-700 font-medium">Partner with 8-10 schools in the first operational year.</p>
+                </div>
+                <div class="border-l-4 border-green-500 pl-6 py-4">
+                    <span class="text-3xl font-bold text-gray-200 block mb-2">02</span>
+                    <p class="text-gray-700 font-medium">Achieve at least 65% student subscription participation.</p>
+                </div>
+                <div class="border-l-4 border-green-500 pl-6 py-4">
+                    <span class="text-3xl font-bold text-gray-200 block mb-2">03</span>
+                    <p class="text-gray-700 font-medium">Reduce unhealthy snack consumption in schools by 30%.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-green-900 text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-12 text-center">Who We Serve</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-6 border border-white/20 rounded-xl">
+                    <i class="fas fa-child text-4xl mb-4 text-green-300"></i>
+                    <h4 class="text-xl font-bold mb-2">Students</h4>
+                    <p class="text-sm text-green-100 opacity-80">Kindergarten and primary students receiving quality nutrition.</p>
+                </div>
+                <div class="p-6 border border-white/20 rounded-xl">
+                    <i class="fas fa-users text-4xl mb-4 text-green-300"></i>
+                    <h4 class="text-xl font-bold mb-2">Parents</h4>
+                    <p class="text-sm text-green-100 opacity-80">Monitoring tools and professional guidance for their children's health.</p>
+                </div>
+                <div class="p-6 border border-white/20 rounded-xl">
+                    <i class="fas fa-school text-4xl mb-4 text-green-300"></i>
+                    <h4 class="text-xl font-bold mb-2">Schools</h4>
+                    <p class="text-sm text-green-100 opacity-80">A structured preventive health environment for educational institutions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto bg-slate-50 rounded-3xl overflow-hidden shadow-xl flex flex-col md:flex-row">
+                <div class="md:w-1/3 gradient-bg p-10 text-white">
+                    <h3 class="text-2xl font-bold mb-6">Contact Us</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-center space-x-4">
+                            <i class="fas fa-envelope text-green-300"></i>
+                            <span>info@e-hksp.edu.sa</span>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <i class="fas fa-phone text-green-300"></i>
+                            <span>+966 123 456 789</span>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <i class="fas fa-map-marker-alt text-green-300"></i>
+                            <span>Medina, Saudi Arabia</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-2/3 p-10">
+                    <form class="space-y-4">
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <input type="text" placeholder="Your Name" class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:outline-none focus:ring-2 focus:ring-green-500">
+                            <input type="email" placeholder="Email Address" class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:outline-none focus:ring-2 focus:ring-green-500">
+                        </div>
+                        <textarea placeholder="Message" rows="4" class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:outline-none focus:ring-2 focus:ring-green-500"></textarea>
+                        <button class="w-full bg-green-600 text-white py-3 rounded-lg font-bold hover:bg-green-700 transition">Send Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-gray-400 py-12 border-t border-gray-800">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex items-center justify-center space-x-2 mb-6">
+                <div class="bg-green-600 text-white p-1 rounded">
+                    <i class="fas fa-heartbeat"></i>
+                </div>
+                <span class="text-xl font-bold text-white uppercase tracking-wider">e-HKSP</span>
+            </div>
+            <p class="mb-6 max-w-md mx-auto text-sm">
+                Taibah University | Applied College<br>
+                E-commerce and Logistics Diploma Graduation Project
+            </p>
+            <div class="flex justify-center space-x-6 text-xl mb-8">
+                <a href="#" class="hover:text-white transition"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="hover:text-white transition"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="hover:text-white transition"><i class="fab fa-instagram"></i></a>
+            </div>
+            <div class="text-xs border-t border-gray-800 pt-8">
+                &copy; 2026 e-Healthy Kids School Project. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth Scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+
